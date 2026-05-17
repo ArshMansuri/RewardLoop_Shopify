@@ -1,0 +1,392 @@
+.rewardloop-participants-hero,
+.rewardloop-participants-card,
+.rewardloop-participants-side-card,
+.rewardloop-participants-kpi {
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
+}
+
+.rewardloop-participants-hero {
+  align-items: center;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 20px;
+}
+
+.rewardloop-participants-hero p,
+.rewardloop-participants-header p,
+.rewardloop-participants-profile p,
+.rewardloop-participants-empty-side p {
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 6px 0 0;
+}
+
+.rewardloop-participants-hero-note {
+  background: #f3f4f6;
+  border-radius: 999px;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 650;
+  padding: 8px 12px;
+  white-space: nowrap;
+}
+
+.rewardloop-participants-kpi-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.rewardloop-participants-kpi {
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+}
+
+.rewardloop-participants-kpi span {
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.rewardloop-participants-kpi strong {
+  color: #111827;
+  font-size: 28px;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.rewardloop-participants-kpi small {
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.rewardloop-participants-layout {
+  align-items: start;
+  display: grid;
+  gap: 20px;
+  grid-template-columns: minmax(0, 1fr) 340px;
+}
+
+.rewardloop-participants-card {
+  overflow: hidden;
+}
+
+.rewardloop-participants-header {
+  align-items: center;
+  border-bottom: 1px solid #eef0f3;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 18px 20px;
+}
+
+.rewardloop-participants-header > span {
+  background: #f3f4f6;
+  border-radius: 999px;
+  color: #374151;
+  font-size: 12px;
+  font-weight: 650;
+  padding: 7px 10px;
+  white-space: nowrap;
+}
+
+.rewardloop-participants-toolbar {
+  align-items: end;
+  border-bottom: 1px solid #eef0f3;
+  display: grid;
+  gap: 12px;
+  grid-template-columns:
+    minmax(220px, 1fr) minmax(160px, 220px) minmax(140px, 180px)
+    minmax(150px, 190px);
+  padding: 16px 20px;
+}
+
+.rewardloop-participants-field {
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  font-weight: 650;
+  gap: 8px;
+  min-width: 0;
+}
+
+.rewardloop-participants-field input,
+.rewardloop-participants-field select {
+  background: #ffffff;
+  border: 1px solid #cfd4dc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #111827;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 400;
+  height: 44px;
+  padding: 8px 12px;
+  width: 100%;
+}
+
+.rewardloop-participants-field input:focus,
+.rewardloop-participants-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  outline: none;
+}
+
+.rewardloop-participants-table-wrap {
+  overflow-x: auto;
+}
+
+.rewardloop-participants-table {
+  border-collapse: collapse;
+  min-width: 1180px;
+  width: 100%;
+}
+
+.rewardloop-participants-table th,
+.rewardloop-participants-table td {
+  border-bottom: 1px solid #e5e7eb;
+  padding: 12px;
+  text-align: left;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.rewardloop-participants-table th {
+  color: #4b5563;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.rewardloop-participants-table td {
+  color: #111827;
+  font-size: 13px;
+}
+
+.rewardloop-participants-selected-row {
+  background: #f8fbff;
+}
+
+.rewardloop-participant-name {
+  display: grid;
+  gap: 4px;
+  min-width: 180px;
+}
+
+.rewardloop-participant-name small {
+  color: #6b7280;
+  font-size: 12px;
+}
+
+.rewardloop-participants-status {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 650;
+  line-height: 1;
+  padding: 6px 10px;
+}
+
+.rewardloop-participants-status-pending {
+  background: #f3f4f6;
+  color: #4b5563;
+}
+
+.rewardloop-participants-status-unlocked {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.rewardloop-participants-status-generated {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.rewardloop-participants-status-claimed {
+  background: #f0fdf4;
+  color: #15803d;
+}
+
+.rewardloop-participants-actions,
+.rewardloop-participants-side-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.rewardloop-participants-side-actions {
+  flex-wrap: wrap;
+}
+
+.rewardloop-participants-button {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #cfd4dc;
+  border-radius: 8px;
+  color: #111827;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  height: 36px;
+  justify-content: center;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.rewardloop-participants-button:hover {
+  background: #f6f6f7;
+}
+
+.rewardloop-participants-button-primary {
+  background: #202223;
+  border-color: #202223;
+  color: #ffffff;
+}
+
+.rewardloop-participants-button-primary:hover {
+  background: #000000;
+}
+
+.rewardloop-participants-empty-state {
+  align-items: center;
+  color: #4b5563;
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+  padding: 32px;
+  text-align: center;
+}
+
+.rewardloop-participants-empty-state strong {
+  color: #111827;
+  font-size: 15px;
+}
+
+.rewardloop-participants-empty-state p {
+  margin: 0;
+  max-width: 440px;
+}
+
+.rewardloop-participants-side {
+  display: grid;
+  gap: 16px;
+  position: sticky;
+  top: 18px;
+}
+
+.rewardloop-participants-side-card {
+  display: grid;
+  gap: 16px;
+  padding: 18px;
+}
+
+.rewardloop-participants-profile {
+  align-items: center;
+  display: grid;
+  gap: 12px;
+  grid-template-columns: auto 1fr;
+}
+
+.rewardloop-participants-profile > span {
+  align-items: center;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  color: #1d4ed8;
+  display: inline-flex;
+  font-size: 16px;
+  font-weight: 750;
+  height: 42px;
+  justify-content: center;
+  text-transform: uppercase;
+  width: 42px;
+}
+
+.rewardloop-participants-summary-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.rewardloop-participants-summary-list div {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: minmax(115px, auto) 1fr;
+}
+
+.rewardloop-participants-summary-list dt {
+  color: #6b7280;
+}
+
+.rewardloop-participants-summary-list dd {
+  color: #111827;
+  font-weight: 650;
+  margin: 0;
+  overflow-wrap: anywhere;
+  text-align: right;
+}
+
+.rewardloop-participants-empty-side {
+  display: grid;
+  gap: 8px;
+}
+
+.rewardloop-participants-tip-list {
+  display: grid;
+  gap: 12px;
+}
+
+.rewardloop-participants-tip-list div {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: auto 1fr;
+}
+
+.rewardloop-participants-tip-list span {
+  align-items: center;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  color: #1d4ed8;
+  display: inline-flex;
+  font-size: 12px;
+  font-weight: 700;
+  height: 24px;
+  justify-content: center;
+  width: 24px;
+}
+
+.rewardloop-participants-tip-list p {
+  color: #4b5563;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 0;
+}
+
+@media (max-width: 1000px) {
+  .rewardloop-participants-hero,
+  .rewardloop-participants-kpi-grid,
+  .rewardloop-participants-layout,
+  .rewardloop-participants-header,
+  .rewardloop-participants-toolbar {
+    grid-template-columns: 1fr;
+  }
+
+  .rewardloop-participants-side {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .rewardloop-participants-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}

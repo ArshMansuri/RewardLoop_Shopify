@@ -1,0 +1,293 @@
+.rewardloop-setup-guide {
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
+  overflow: hidden;
+}
+
+.rewardloop-setup-guide summary {
+  align-items: center;
+  cursor: pointer;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  list-style: none;
+  padding: 18px 20px;
+}
+
+.rewardloop-setup-guide summary::-webkit-details-marker {
+  display: none;
+}
+
+.rewardloop-setup-guide summary p,
+.rewardloop-dashboard-header p {
+  color: #4b5563;
+  font-size: 14px;
+  line-height: 1.45;
+  margin: 6px 0 0;
+}
+
+.setup-toggle-button {
+  align-items: center;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #6b7280;
+  cursor: pointer;
+  display: flex;
+  font-size: 18px;
+  height: 32px;
+  justify-content: center;
+  line-height: 1;
+  padding: 0;
+  width: 32px;
+}
+
+.setup-toggle-button:hover {
+  background: #f1f1f1;
+  color: #111827;
+}
+
+.setup-toggle-button:focus-visible {
+  outline: 2px solid #005bd3;
+  outline-offset: 2px;
+}
+
+.rewardloop-setup-steps {
+  border-top: 1px solid #eef0f3;
+  display: grid;
+  gap: 0;
+}
+
+.rewardloop-setup-step {
+  align-items: center;
+  border-top: 1px solid #eef0f3;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  padding: 16px 20px;
+}
+
+.rewardloop-setup-step:first-child {
+  border-top: 0;
+}
+
+.rewardloop-setup-step > span {
+  align-items: center;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  border-radius: 999px;
+  color: #1d4ed8;
+  display: inline-flex;
+  font-size: 13px;
+  font-weight: 700;
+  height: 30px;
+  justify-content: center;
+  width: 30px;
+}
+
+.rewardloop-setup-step p {
+  color: #4b5563;
+  font-size: 13px;
+  line-height: 1.45;
+  margin: 5px 0 0;
+}
+
+.rewardloop-setup-step-title {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rewardloop-step-badge {
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1;
+  padding: 5px 8px;
+}
+
+.rewardloop-step-badge-required {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.rewardloop-step-badge-next {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.rewardloop-step-badge-completed {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.rewardloop-dashboard-button {
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #cfd4dc;
+  border-radius: 8px;
+  color: #111827;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  height: 36px;
+  justify-content: center;
+  padding: 0 12px;
+  white-space: nowrap;
+}
+
+.rewardloop-dashboard-button:hover {
+  background: #f6f6f7;
+}
+
+.rewardloop-dashboard-button-primary {
+  background: #202223;
+  border-color: #202223;
+  color: #ffffff;
+}
+
+.rewardloop-dashboard-button-primary:hover {
+  background: #000000;
+}
+
+.rewardloop-setup-step small {
+  color: #6b7280;
+  display: block;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.rewardloop-dashboard-header {
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
+  padding: 18px 20px;
+}
+
+.rewardloop-dashboard-kpi-grid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.rewardloop-dashboard-kpi {
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
+  display: grid;
+  gap: 6px;
+  padding: 16px;
+}
+
+.rewardloop-dashboard-kpi span {
+  color: #4b5563;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.rewardloop-dashboard-kpi strong {
+  color: #111827;
+  font-size: 28px;
+  font-weight: 750;
+  line-height: 1.1;
+}
+
+.rewardloop-dashboard-kpi small {
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.rewardloop-dashboard-grid {
+  align-items: start;
+  display: grid;
+  gap: 16px;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.8fr);
+}
+
+.rewardloop-dashboard-card {
+  background: #ffffff;
+  border: 1px solid #e1e5ea;
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(17, 24, 39, 0.05);
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.rewardloop-action-list {
+  display: grid;
+  gap: 10px;
+}
+
+.rewardloop-action-list button {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  cursor: pointer;
+  display: grid;
+  gap: 4px;
+  padding: 12px;
+  text-align: left;
+}
+
+.rewardloop-action-list button:hover {
+  background: #f8fbff;
+  border-color: #93c5fd;
+}
+
+.rewardloop-action-list strong {
+  color: #111827;
+  font-size: 13px;
+}
+
+.rewardloop-action-list small,
+.rewardloop-empty-dashboard p {
+  color: #6b7280;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.rewardloop-empty-dashboard {
+  background: #f9fafb;
+  border: 1px dashed #cfd4dc;
+  border-radius: 8px;
+  display: grid;
+  gap: 6px;
+  padding: 18px;
+}
+
+.rewardloop-empty-dashboard strong {
+  color: #111827;
+  font-size: 14px;
+}
+
+.rewardloop-empty-dashboard p {
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .rewardloop-setup-guide summary,
+  .rewardloop-setup-step,
+  .rewardloop-dashboard-kpi-grid,
+  .rewardloop-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .setup-toggle-button {
+    justify-self: start;
+  }
+}
+
+@media (max-width: 600px) {
+  .rewardloop-dashboard-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+}
